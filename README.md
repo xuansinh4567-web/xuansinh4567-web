@@ -1,32 +1,21 @@
-### 👋 Hi there, I'm Mai Xuân Sinh
+# 👋 Hi there
 
-**Software Engineering Student @ FPT University HCMC** (`GPA 3.30/4.0 · Consecutive Honor Student`) building **clean Java / Spring Boot backends, contract-driven full-stack systems, and reliable AI workflows**.
+I'm Mai Xuân Sinh, a passionate software developer and Software Engineering student at FPT University in Ho Chi Minh City. Through hackathons, collaborative team products, and personal automation tools, I've focused on turning complex real-world workflows into reliable web systems — and I'm currently seeking Software Engineer Intern opportunities in Java Backend or Full-Stack development.
 
-<p align="left">
-  <a href="mailto:xuansinh4567@gmail.com">
-    <img src="https://img.shields.io/badge/Email-xuansinh4567%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/xuansinh4567-web">
-    <img src="https://img.shields.io/badge/GitHub-xuansinh4567--web-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <img src="https://img.shields.io/badge/Location-Ho_Chi_Minh_City%2C_Vietnam-0F766E?style=for-the-badge" alt="Location" />
-  <img src="https://img.shields.io/badge/Status-Open_to_Java_%2F_Backend_%2F_Full--Stack_Intern-2563EB?style=for-the-badge" alt="Status" />
-</p>
+## 🚀 Expertise
 
-- **Backend & System Architecture:** Java 21, Spring Boot, Spring Security (`JWT`, `RBAC`, `BCrypt`), OpenAPI 3.0 contract-first APIs, Flyway migrations & relational schemas (`PostgreSQL`, `SQL Server`, `MySQL`, `Supabase`).
-- **Full-Stack & Practical AI Engineering:** TypeScript, React 19, Next.js 15, Vector RAG, and production LLM pipelines (Google Gemini) built with structured JSON outputs, multi-model failover & fault-tolerant automation.
-- **Quality Gates & DevOps:** JUnit 5, Vitest, Playwright E2E, SonarQube (`≥95%` test coverage CI), Docker Compose, Caddy HTTPS & GitHub Actions CI/CD.
+Passionate about building solid system foundations, I specialize in backend and full-stack web development with Java, Spring Boot, and TypeScript. Combining contract-first API design (OpenAPI) and relational database schemas with modern React and Next.js interfaces, I focus on clean layered architecture, role-based security, and maintainable code that scales cleanly across a team.
 
----
+Across my recent projects — from a real-time fintech fraud-detection co-pilot built for the MoMo Tech Contest to a multi-role enterprise management platform — I enjoy integrating practical AI capabilities such as Vector RAG and structured Gemini pipelines with automatic failover. I pair feature delivery with strict engineering discipline, backing systems with automated test suites (JUnit, Vitest, Playwright E2E), SonarQube quality gates, Docker, and GitHub Actions CI/CD.
 
-### 🏆 Flagship & Hackathon Systems
+## 🏆 Featured Projects
 
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
       <h4>🛡️ <a href="https://github.com/xuansinh4567-web/-momo-mira-copilot">MoMo MIRA: AI Payment Co-Pilot &amp; Fraud Shield</a></h4>
       <p><b>Context:</b> MoMo Tech Contest 2026 &nbsp;|&nbsp; 🌐 <a href="https://momo-mira-copilot.vercel.app"><b>Live Demo ↗</b></a></p>
-      <p>Dual-surface fintech workspace: <b>&lt;10s pre-transfer scam detection</b> (impersonation, mule accounts, SIMO blacklist, name mismatch) + natural chat/voice AI payment co-pilot (<code>/app</code>), synced bi-directionally in real time with a 3-role RBAC Fraud/SecOps console &amp; audit trail (<code>/admin</code>).</p>
+      <p>Dual-surface fintech workspace featuring <b>&lt;10s pre-transfer scam detection</b> (impersonation, mule accounts, SIMO blacklist, name mismatch) and a natural chat/voice AI payment co-pilot (<b>/app</b>), synced bi-directionally in real time with a 3-role RBAC Fraud/SecOps console and audit trail (<b>/admin</b>).</p>
       <p>
         <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
@@ -39,7 +28,7 @@
     <td width="50%" valign="top">
       <h4>🏟️ <a href="https://github.com/DinDin2312/SWP391-team-4">NEXUS Sports Center: Multi-Role ERP &amp; Agentic RAG</a></h4>
       <p><b>Role:</b> Full-Stack Developer (Team Project)</p>
-      <p>End-to-end operations platform unifying 4 internal roles (<code>Manager</code>, <code>Receptionist</code>, <code>Coach</code>, <code>Member</code>) with <code>Coach × Room × Member</code> conflict-locking guards, multi-gateway payments (<b>PayOS / VietQR / VNPay / MoMo</b>), Vector RAG assistant, <b>≥95% CI test coverage</b>, and Docker + Caddy HTTPS CD.</p>
+      <p>End-to-end operations platform unifying 4 internal roles (Manager, Receptionist, Coach, Member) with <b>Coach × Room × Member</b> conflict-locking guards, multi-gateway payments (PayOS, VietQR, VNPay, MoMo), Vector RAG assistant, <b>≥95% CI test coverage</b>, and Docker + Caddy HTTPS CD.</p>
       <p>
         <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
         <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
@@ -54,7 +43,7 @@
     <td width="50%" valign="top">
       <h4>💑 <a href="https://github.com/michaeltran8386/gowithbae-be">GoWithBae: Contract-First Venue Discovery Platform</a></h4>
       <p><b>Role:</b> Backend, Integration &amp; UI &nbsp;|&nbsp; 🌐 <a href="https://gowithbae.vercel.app"><b>Live Demo ↗</b></a></p>
-      <p>Single-source-of-truth <b>OpenAPI 3.0</b> contract generating Spring Boot 4 / Java 21 delegate interfaces and typed <code>openapi-fetch</code> React 19 clients; Supabase PostgreSQL + Flyway migrations, authenticated support ticket attachments, and Render/Vercel deployment.</p>
+      <p>Single-source-of-truth <b>OpenAPI 3.0</b> contract generating Spring Boot 4 / Java 21 delegate interfaces and typed openapi-fetch React 19 clients; Supabase PostgreSQL + Flyway migrations, authenticated support ticket attachments, and Render/Vercel deployment.</p>
       <p>
         <img src="https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java 21" />
         <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
@@ -81,21 +70,16 @@
   </tr>
 </table>
 
----
-
-### ⚡ More Engineering & Creative Projects
+## ⚡ More Projects
 
 | Project | Highlights & Architecture | Stack & Links |
 | :--- | :--- | :--- |
-| 🏢 **[OJT Placement Portal](https://github.com/michaeltran8386/xelanbandap)** | 3-role university internship platform (`Student · Enterprise · School Admin`) featuring CV workflows, conflict-checked interview slots &amp; time-bounded offer acceptance. *(Team Collaborator)* | `TypeScript · React · PostgreSQL · Docker` |
-| 🧱 **[Team Portal &amp; Admin CMS Monorepo](https://github.com/xuansinh4567-web/AI_THUC_CHIEN_2026)** | Full-stack TypeScript monorepo with shared Zod contract package, Node 24 `node:sqlite` REST API, Admin CMS, Docker Compose &amp; Playwright E2E CI quality gate. | `Next.js 15 · Node 24 · Zod · SQLite · Playwright · Docker` |
-| 🎨 **[Van Gogh: Starry Night](https://github.com/xuansinh4567-web/van-gogh-starry-night)** | Interactive WebGL &amp; GSAP visual tribute featuring custom shader transitions, particle choreography &amp; ambient soundtrack. | `Three.js · WebGL · GSAP · JavaScript` · [**Live Demo ↗**](https://van-gogh-starry-night.vercel.app) |
+| 🏢 **[OJT Placement Portal](https://github.com/michaeltran8386/xelanbandap)** | 3-role university internship platform (Student, Enterprise, School Admin) featuring CV workflows, conflict-checked interview slots &amp; time-bounded offer acceptance. *(Team Collaborator)* | TypeScript · React · PostgreSQL · Docker |
+| 🧱 **[Team Portal &amp; Admin CMS Monorepo](https://github.com/xuansinh4567-web/AI_THUC_CHIEN_2026)** | Full-stack TypeScript monorepo with shared Zod contract package, Node 24 SQLite REST API, Admin CMS, Docker Compose &amp; Playwright E2E CI quality gate. | Next.js 15 · Node 24 · Zod · SQLite · Playwright · Docker |
+| 🎨 **[Van Gogh: Starry Night](https://github.com/xuansinh4567-web/van-gogh-starry-night)** | Interactive WebGL &amp; GSAP visual tribute featuring custom shader transitions, particle choreography &amp; ambient soundtrack. | Three.js · WebGL · GSAP · JavaScript · [**Live Demo ↗**](https://van-gogh-starry-night.vercel.app) |
 
----
+## 💻 Tech Stack
 
-### 💻 Tech Stack
-
-**Backend & Architecture**
 <p align="left">
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
@@ -104,10 +88,6 @@
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
   <img src="https://img.shields.io/badge/OpenAPI-6BA539?style=for-the-badge&logo=openapiinitiative&logoColor=white" alt="OpenAPI" />
-</p>
-
-**Frontend & Web**
-<p align="left">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
@@ -115,20 +95,12 @@
   <img src="https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white" alt="Redux" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
   <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js" />
-</p>
-
-**Databases & AI**
-<p align="left">
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/SQL_Server-CC292B?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
   <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
   <img src="https://img.shields.io/badge/Flyway-CC0200?style=for-the-badge&logo=flyway&logoColor=white" alt="Flyway" />
   <img src="https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
-</p>
-
-**Testing, QA & DevOps**
-<p align="left">
   <img src="https://img.shields.io/badge/JUnit5-25A162?style=for-the-badge&logo=junit5&logoColor=white" alt="JUnit5" />
   <img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" alt="Vitest" />
   <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" />
@@ -138,17 +110,13 @@
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
 
----
+## 🎓 Education & Certifications
 
-### 🎓 Education, Honors & Certifications
+- **B.S. in Software Engineering — FPT University HCMC** (2024 – 2028) · GPA: 3.30/4.0 (8.25/10)
+- **Consecutive Honor Student** · Achieved Grade A across OOP Programming modules
+- **Certifications:** *Object Oriented Programming in Java Specialization* · *Data Structures and Algorithms (UC San Diego)* · *Generative AI in Software Development (Amazon)*
 
-- **B.S. in Software Engineering — FPT University HCMC** (2024 – 2028) · **GPA: 3.30/4.0** (`8.25/10`)
-- 🏅 **Consecutive Honor Student** · Achieved **Grade A** across OOP Programming modules
-- 📜 **Certifications:** *Object Oriented Programming in Java Specialization* · *Data Structures and Algorithms (UC San Diego)* · *Generative AI in Software Development (Amazon)*
-
----
-
-### 📊 GitHub Activity & Contributions
+## 📊 GitHub Activity
 
 <table width="100%">
   <tr>
@@ -170,13 +138,13 @@
   </tr>
 </table>
 
----
+## 🌐 Connect
 
-<p align="center">
+<p align="left">
   <a href="mailto:xuansinh4567@gmail.com">
-    <img src="https://img.shields.io/badge/Email-xuansinh4567%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
   <a href="https://github.com/xuansinh4567-web">
-    <img src="https://img.shields.io/badge/GitHub-xuansinh4567--web-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
