@@ -27,7 +27,7 @@ Across my recent projects — from a real-time fintech fraud-detection co-pilot 
     </td>
     <td width="50%" valign="top">
       <h4>🏟️ <a href="https://github.com/DinDin2312/SWP391-team-4">NEXUS Sports Center: Multi-Role ERP &amp; Agentic RAG</a></h4>
-      <p><b>Role:</b> Full-Stack Developer (Team Project)</p>
+      <p><b>Role:</b> Full-Stack Developer (Team Project) &nbsp;|&nbsp; 🌐 <a href="https://nexussport.duckdns.org/"><b>Live Demo ↗</b></a></p>
       <p>End-to-end operations platform unifying 4 internal roles (Manager, Receptionist, Coach, Member) with <b>Coach × Room × Member</b> conflict-locking guards, multi-gateway payments (PayOS, VietQR, VNPay, MoMo), Vector RAG assistant, <b>≥95% CI test coverage</b>, and Docker + Caddy HTTPS CD.</p>
       <p>
         <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
