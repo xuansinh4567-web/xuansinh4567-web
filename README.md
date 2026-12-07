@@ -3,18 +3,18 @@
 **Software Engineering Student @ FPT University HCMC** (`GPA 3.30/4.0 · Consecutive Honor Student`) building **clean Java / Spring Boot backends, contract-driven full-stack systems, and reliable AI workflows**.
 
 <p align="left">
-  <a href="https://xuansinh-portfolio.web.app">
-    <img src="https://img.shields.io/badge/3D_Portfolio_%26_CV-xuansinh--portfolio.web.app-111827?style=for-the-badge&logo=firebase&logoColor=FFCA28" alt="Interactive 3D Portfolio & CV" />
-  </a>
   <a href="mailto:xuansinh4567@gmail.com">
     <img src="https://img.shields.io/badge/Email-xuansinh4567%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/xuansinh4567-web">
+    <img src="https://img.shields.io/badge/GitHub-xuansinh4567--web-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <img src="https://img.shields.io/badge/Location-Ho_Chi_Minh_City%2C_Vietnam-0F766E?style=for-the-badge" alt="Location" />
   <img src="https://img.shields.io/badge/Status-Open_to_Java_%2F_Backend_%2F_Full--Stack_Intern-2563EB?style=for-the-badge" alt="Status" />
 </p>
 
-- **Backend & System Architecture:** Java 21, Spring Boot, Spring Security (`JWT`, `OAuth2`, `BCrypt`, `RBAC`), OpenAPI 3.0 contract-first APIs, Flyway migrations & relational schemas (`PostgreSQL`, `SQL Server`, `MySQL`, `Supabase`).
-- **Full-Stack & Practical AI Engineering:** TypeScript, React 19, Next.js 15, Vector RAG, and production LLM pipelines (Google Gemini) built with structured output gates, multi-model failover, HITL approval & deterministic fallbacks.
+- **Backend & System Architecture:** Java 21, Spring Boot, Spring Security (`JWT`, `RBAC`, `BCrypt`), OpenAPI 3.0 contract-first APIs, Flyway migrations & relational schemas (`PostgreSQL`, `SQL Server`, `MySQL`, `Supabase`).
+- **Full-Stack & Practical AI Engineering:** TypeScript, React 19, Next.js 15, Vector RAG, and production LLM pipelines (Google Gemini) built with structured JSON outputs, multi-model failover & fault-tolerant automation.
 - **Quality Gates & DevOps:** JUnit 5, Vitest, Playwright E2E, SonarQube (`≥95%` test coverage CI), Docker Compose, Caddy HTTPS & GitHub Actions CI/CD.
 
 ---
@@ -66,16 +66,16 @@
       <p>🔗 <a href="https://github.com/michaeltran8386/gowithbae-be">Backend Repo</a> · <a href="https://github.com/michaeltran8386/gowithbae-fe">Frontend Repo</a></p>
     </td>
     <td width="50%" valign="top">
-      <h4>📚 <a href="https://github.com/hayhs1234/HSF302-Project">StudyHub: Academic Vault &amp; Grounded AI Tutor</a></h4>
-      <p><b>Role:</b> Backend &amp; AI Integration Developer (Team Project)</p>
-      <p>Course-organized document repository &amp; AI study assistant grounded on student uploads (source-cited Q&amp;A, timed mock quizzes, progress tracking). Engineered Spring Security with Google OAuth2 account linking, zero-downtime <code>SHA-256 → BCrypt</code> hash upgrade, CSRF protection &amp; multi-model Gemini/Groq failover.</p>
+      <h4>📡 <a href="https://github.com/xuansinh4567-web/dev-tech-radar">Dev Tech Radar: Autonomous AI News Pipeline</a></h4>
+      <p><b>Role:</b> Creator &amp; Maintainer (Personal Project)</p>
+      <p>Zero-cost daily developer intelligence pipeline scheduled via <b>GitHub Actions</b> (07:00 ICT). Aggregates GitHub Trending, Hacker News &amp; Hugging Face Papers with per-source fault isolation, URL deduplication, structured Vietnamese summaries via <b>Gemini API</b>, smart chunked Telegram HTML delivery &amp; auto-committed state.</p>
       <p>
-        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-        <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" alt="Spring Security" />
-        <img src="https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white" alt="Hibernate" />
-        <img src="https://img.shields.io/badge/SQL_Server-CC292B?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
-        <img src="https://img.shields.io/badge/OAuth2-EB5424?style=flat-square&logo=openid&logoColor=white" alt="OAuth2" />
-        <img src="https://img.shields.io/badge/Gemini_AI-4285F4?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini AI" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Node.js_22-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js 22" />
+        <img src="https://img.shields.io/badge/Gemini_API-4285F4?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini API" />
+        <img src="https://img.shields.io/badge/Telegram_Bot-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram Bot" />
+        <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+        <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
       </p>
     </td>
   </tr>
@@ -83,15 +83,13 @@
 
 ---
 
-### ⚡ More Engineering, Automation & Creative Projects
+### ⚡ More Engineering & Creative Projects
 
 | Project | Highlights & Architecture | Stack & Links |
 | :--- | :--- | :--- |
-| 📡 **[Dev Tech Radar](https://github.com/xuansinh4567-web/dev-tech-radar)** | Autonomous daily tech intelligence pipeline aggregating GitHub Trending, Hacker News &amp; Hugging Face Papers with fault isolation, URL deduplication, Vietnamese Gemini summaries &amp; auto-committed history via GitHub Actions. | `Node.js 22 · TypeScript · Gemini API · Telegram Bot · GitHub Actions` |
-| 🗓️ **[StudyFlow Planner](https://github.com/xuansinh4567-web/studyflow-planner)** | Full-stack AI weekly scheduler with structured Output Gates, Human-in-the-Loop (HITL) approval, deterministic scheduler fallback &amp; AI trace logging. | `TypeScript · React 19 · Express · PostgreSQL/SQLite` · [**Live Demo ↗**](https://studyflow-planner-beta.vercel.app) |
 | 🏢 **[OJT Placement Portal](https://github.com/michaeltran8386/xelanbandap)** | 3-role university internship platform (`Student · Enterprise · School Admin`) featuring CV workflows, conflict-checked interview slots &amp; time-bounded offer acceptance. *(Team Collaborator)* | `TypeScript · React · PostgreSQL · Docker` |
 | 🧱 **[Team Portal &amp; Admin CMS Monorepo](https://github.com/xuansinh4567-web/AI_THUC_CHIEN_2026)** | Full-stack TypeScript monorepo with shared Zod contract package, Node 24 `node:sqlite` REST API, Admin CMS, Docker Compose &amp; Playwright E2E CI quality gate. | `Next.js 15 · Node 24 · Zod · SQLite · Playwright · Docker` |
-| 🎨 **[Interactive 3D Portfolio](https://github.com/xuansinh4567-web/portfolio)** &amp; **[Van Gogh: Starry Night](https://github.com/xuansinh4567-web/van-gogh-starry-night)** | Interactive Three.js / WebGL &amp; GSAP web experiences featuring custom 3D scenes, bilingual EN/VI case studies &amp; downloadable CV. | `Three.js · WebGL · GSAP · React 19 · TypeScript` · [**Portfolio ↗**](https://xuansinh-portfolio.web.app) · [**Starry Night ↗**](https://van-gogh-starry-night.vercel.app) |
+| 🎨 **[Van Gogh: Starry Night](https://github.com/xuansinh4567-web/van-gogh-starry-night)** | Interactive WebGL &amp; GSAP visual tribute featuring custom shader transitions, particle choreography &amp; ambient soundtrack. | `Three.js · WebGL · GSAP · JavaScript` · [**Live Demo ↗**](https://van-gogh-starry-night.vercel.app) |
 
 ---
 
@@ -175,9 +173,6 @@
 ---
 
 <p align="center">
-  <a href="https://xuansinh-portfolio.web.app">
-    <img src="https://img.shields.io/badge/Portfolio-xuansinh--portfolio.web.app-111827?style=flat-square&logo=firebase&logoColor=FFCA28" alt="Portfolio" />
-  </a>
   <a href="mailto:xuansinh4567@gmail.com">
     <img src="https://img.shields.io/badge/Email-xuansinh4567%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
