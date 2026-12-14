@@ -141,6 +141,9 @@ Across my recent projects — from a real-time fintech fraud-detection co-pilot 
 ## 🌐 Connect
 
 <p align="left">
+  <a href="https://xuansinh-portfolio.web.app">
+    <img src="https://img.shields.io/badge/Portfolio-FF5722?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
   <a href="mailto:xuansinh4567@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
