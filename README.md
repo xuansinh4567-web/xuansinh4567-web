@@ -2,6 +2,8 @@
 
 I'm Mai Xuân Sinh, a passionate software developer and Software Engineering student at FPT University in Ho Chi Minh City. Through hackathons, collaborative team products, and personal automation tools, I've focused on turning complex real-world workflows into reliable web systems — and I'm currently seeking Software Engineer Intern opportunities in Java Backend or Full-Stack development.
 
+🌐 **Portfolio & Case Studies:** [xuansinh-portfolio.web.app ↗](https://xuansinh-portfolio.web.app)
+
 ## 🚀 Expertise
 
 Passionate about building solid system foundations, I specialize in backend and full-stack web development with Java, Spring Boot, and TypeScript. Combining contract-first API design (OpenAPI) and relational database schemas with modern React and Next.js interfaces, I focus on clean layered architecture, role-based security, and maintainable code that scales cleanly across a team.
