@@ -19,10 +19,7 @@ I'm a Software Engineering student at FPT University in Ho Chi Minh City. I buil
   <tr>
     <td width="38%" valign="top">
       <a href="https://momo-mira-copilot.vercel.app">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/mira-dark.svg">
-          <img src="assets/mira-light.svg" width="100%" alt="Transfers pass a checkpoint and the suspicious one is stopped" />
-        </picture>
+        <img src="assets/mira.svg" width="100%" alt="Transfers pass a checkpoint and the suspicious one is stopped" />
       </a>
       <p><code>Next.js</code> <code>TypeScript</code> <code>Supabase</code> <code>Gemini</code></p>
       <p><a href="https://momo-mira-copilot.vercel.app"><b>Demo</b></a> &nbsp;/&nbsp; <a href="https://github.com/xuansinh4567-web/-momo-mira-copilot"><b>Code</b></a></p>
@@ -46,10 +43,7 @@ I'm a Software Engineering student at FPT University in Ho Chi Minh City. I buil
   <tr>
     <td width="38%" valign="top">
       <a href="https://nexussport.duckdns.org/">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/nexus-dark.svg">
-          <img src="assets/nexus-light.svg" width="100%" alt="A booking skips busy slots and locks the first free one" />
-        </picture>
+        <img src="assets/nexus.svg" width="100%" alt="A booking skips busy slots and locks the first free one" />
       </a>
       <p><code>Java</code> <code>Spring Boot</code> <code>React</code> <code>MySQL</code></p>
       <p><a href="https://nexussport.duckdns.org/"><b>Demo</b></a> &nbsp;/&nbsp; <a href="https://github.com/DinDin2312/SWP391-team-4"><b>Code</b></a></p>
@@ -73,10 +67,7 @@ I'm a Software Engineering student at FPT University in Ho Chi Minh City. I buil
   <tr>
     <td width="38%" valign="top">
       <a href="https://gowithbae.vercel.app">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/gowithbae-dark.svg">
-          <img src="assets/gowithbae-light.svg" width="100%" alt="One API contract writes matching code on both sides" />
-        </picture>
+        <img src="assets/gowithbae.svg" width="100%" alt="One API contract writes matching code on both sides" />
       </a>
       <p><code>Java 21</code> <code>Spring Boot</code> <code>React</code> <code>PostgreSQL</code></p>
       <p><a href="https://gowithbae.vercel.app"><b>Demo</b></a> &nbsp;/&nbsp; <a href="https://github.com/michaeltran8386/gowithbae-be"><b>Backend</b></a> &nbsp;/&nbsp; <a href="https://github.com/michaeltran8386/gowithbae-fe"><b>Frontend</b></a></p>
@@ -94,10 +85,7 @@ I'm a Software Engineering student at FPT University in Ho Chi Minh City. I buil
   <tr>
     <td width="38%" valign="top">
       <a href="https://github.com/xuansinh4567-web/dev-tech-radar">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/radar-dark.svg">
-          <img src="assets/radar-light.svg" width="100%" alt="A radar sweep turns four news sources into one digest" />
-        </picture>
+        <img src="assets/radar.svg" width="100%" alt="A radar sweep turns four news sources into one digest" />
       </a>
       <p><code>TypeScript</code> <code>Node.js</code> <code>Gemini</code> <code>GitHub Actions</code></p>
       <p><a href="https://github.com/xuansinh4567-web/dev-tech-radar"><b>Code</b></a></p>

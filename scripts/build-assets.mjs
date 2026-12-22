@@ -105,9 +105,12 @@ const svg = (w, h, title, css, body) =>
 }
 
 /* ------------------------------------------------------ project scenes -- */
-const themes = {
-  light: { bg: '#f3f1ec', ink: '#121212', line: '#cfcbc2', soft: '#dedad1' },
-  dark: { bg: '#17181a', ink: '#ede9e1', line: '#3b3c3e', soft: '#2a2b2d' },
+// Each project keeps its own brand colour, so one file works on light and dark pages.
+const colors = {
+  mira: { bg: '#a50064', ink: '#ffffff', line: '#c9468f', soft: '#bf2f80', hot: '#1d0012' },
+  nexus: { bg: '#2060f0', ink: '#0c2a78', line: '#5b8bf6', soft: '#5486f5', hot: '#ffffff' },
+  gowithbae: { bg: '#e8636b', ink: '#ffffff', line: '#f5a3a6', soft: '#f08080', hot: '#6d1420' },
+  radar: { bg: '#0f6b4c', ink: '#ffffff', line: '#3d8a70', soft: '#2a7e61', hot: '#ffc93c' },
 };
 const W = 600, H = 280;
 const tx = (x, y = 0) => `transform:translate(${n(x)}px,${n(y)}px)`;
@@ -123,7 +126,7 @@ function mira(c) {
   bad.push([hit + 1.3, tx(stopX) + ';opacity:1;animation-timing-function:cubic-bezier(.6,0,.9,.4)'], [hit + 1.8, tx(stopX, 170) + ';opacity:1'], [T, tx(stopX, 170)]);
   const shut = hit - 0.35, open = hit + 1.75;
   const gate = (d) => [[0, tx(0)], [shut, tx(0)], [shut + 0.18, tx(0, d)], [open, tx(0, d)], [open + 0.25, tx(0)], [T, tx(0)]];
-  const flash = [[0, `fill:${c.ink}`], [shut + 0.1, `fill:${c.ink}`], [shut + 0.2, `fill:${ORANGE}`], [open, `fill:${ORANGE}`], [open + 0.2, `fill:${c.ink}`], [T, `fill:${c.ink}`]];
+  const flash = [[0, `fill:${c.ink}`], [shut + 0.1, `fill:${c.ink}`], [shut + 0.2, `fill:${c.hot}`], [open, `fill:${c.hot}`], [open + 0.2, `fill:${c.ink}`], [T, `fill:${c.ink}`]];
   const good = [0, 1.15, 5.6];
   const css =
     good.map((t, i) => `.g${i}{animation:g${i} ${T}s linear infinite}` + kf(`g${i}`, T, go(t))).join('') +
@@ -133,7 +136,7 @@ function mira(c) {
   return [css,
     `<path d="M0 ${Y}H${W}" stroke="${c.line}" stroke-width="2"/>` +
     good.map((_, i) => `<rect class="g${i}" y="${Y - S / 2}" width="${S}" height="${S}" fill="${c.ink}" style="transform:translate(${rest[i]}px)"/>`).join('') +
-    `<rect class="bad" y="${Y - S / 2}" width="${S}" height="${S}" fill="${ORANGE}" style="transform:translate(${stopX}px)"/>` +
+    `<rect class="bad" y="${Y - S / 2}" width="${S}" height="${S}" fill="${c.hot}" style="transform:translate(${stopX}px)"/>` +
     `<g class="fl" fill="${c.ink}"><rect class="up" x="${GATE}" y="-40" width="14" height="${Y - 32 + 40}"/><rect class="dn" x="${GATE}" y="${Y + 32}" width="14" height="${H - Y}"/></g>`];
 }
 
@@ -165,9 +168,9 @@ function nexus(c) {
     const a = lock + r * 0.16;
     css += `.f${r}{transform-box:fill-box;transform-origin:left;animation:f${r} ${T}s infinite}` +
       kf(`f${r}`, T, [[0, 'transform:scaleX(0)'], [a, 'transform:scaleX(0);animation-timing-function:cubic-bezier(.2,.8,.2,1)'], [a + 0.35, 'transform:scaleX(1);opacity:1'], [6.9, 'transform:scaleX(1);opacity:1'], [7.15, 'transform:scaleX(1);opacity:0'], [T, 'transform:scaleX(0);opacity:0']]);
-    grid += `<rect class="f${r}" x="${X + FREE * CW + G / 2}" y="${Y0 + r * CH + G / 2}" width="${CW - G}" height="${CH - G}" fill="${ORANGE}"/>`;
+    grid += `<rect class="f${r}" x="${X + FREE * CW + G / 2}" y="${Y0 + r * CH + G / 2}" width="${CW - G}" height="${CH - G}" fill="${c.hot}"/>`;
   }
-  return [css, grid + `<rect class="k" x="${X}" y="${Y0}" width="${CW}" height="${CH * 3}" fill="none" stroke="${ORANGE}" stroke-width="6" style="transform:translate(${FREE * CW}px)"/>`];
+  return [css, grid + `<rect class="k" x="${X}" y="${Y0}" width="${CW}" height="${CH * 3}" fill="none" stroke="${c.hot}" stroke-width="6" style="transform:translate(${FREE * CW}px)"/>`];
 }
 
 /** One contract in the middle writes the same line into both codebases. */
@@ -183,15 +186,15 @@ function bae(c) {
   lens.forEach((len, i) => {
     const ly = y + 30 + i * 32, t = 0.4 + i * 1.05;
     css += `.m${i}{animation:m${i} ${T}s infinite}.w${i}{animation:w${i} ${T}s infinite}.pl${i}{animation:pl${i} ${T}s infinite}.pr${i}{animation:pr${i} ${T}s infinite}` +
-      kf(`m${i}`, T, [[0, `fill:${c.bg}`], [t, `fill:${c.bg}`], [t + 0.12, `fill:${ORANGE}`], [T - 0.4, `fill:${ORANGE}`], [T, `fill:${c.bg}`]]) +
+      kf(`m${i}`, T, [[0, `fill:${c.bg}`], [t, `fill:${c.bg}`], [t + 0.12, `fill:${c.hot}`], [T - 0.4, `fill:${c.hot}`], [T, `fill:${c.bg}`]]) +
       kf(`w${i}`, T, [[0, 'transform:scaleX(0)'], [t + 0.55, 'transform:scaleX(0);animation-timing-function:cubic-bezier(.2,.8,.2,1)'], [t + 0.95, 'transform:scaleX(1);opacity:1'], [T - 0.4, 'transform:scaleX(1);opacity:1'], [T - 0.05, 'transform:scaleX(1);opacity:0'], [T, 'transform:scaleX(0);opacity:0']]) +
       ['l', 'r'].map((s) => {
         const d = s === 'l' ? -78 : 78;
         return kf(`p${s}${i}`, T, [[0, `opacity:0;${tx(0)}`], [t + 0.14, `opacity:0;${tx(0)}`], [t + 0.15, `opacity:1;${tx(0)};animation-timing-function:cubic-bezier(.6,0,.3,1)`], [t + 0.6, `opacity:1;${tx(d)}`], [t + 0.61, `opacity:0;${tx(d)}`], [T, `opacity:0;${tx(0)}`]]);
       }).join('');
-    out += `<rect class="m${i}" x="${cols[1] + 18}" y="${ly}" width="${len}" height="12" fill="${ORANGE}"/>`;
+    out += `<rect class="m${i}" x="${cols[1] + 18}" y="${ly}" width="${len}" height="12" fill="${c.hot}"/>`;
     [cols[0], cols[2]].forEach((x) => (out += `<rect class="w w${i}" x="${x + 18}" y="${ly}" width="${len}" height="12" fill="${c.ink}"/>`));
-    out += `<rect class="p pl${i}" x="${cols[1] - 18}" y="131" width="18" height="18" fill="${ORANGE}"/><rect class="p pr${i}" x="${cols[1] + bw}" y="131" width="18" height="18" fill="${ORANGE}"/>`;
+    out += `<rect class="p pl${i}" x="${cols[1] - 18}" y="131" width="18" height="18" fill="${c.hot}"/><rect class="p pr${i}" x="${cols[1] + bw}" y="131" width="18" height="18" fill="${c.hot}"/>`;
   });
   return [css, out];
 }
@@ -206,14 +209,14 @@ function radar(c) {
   let css = `.sw{transform-origin:${cx}px ${cy}px;animation:sw ${T}s linear infinite}@keyframes sw{to{transform:rotate(360deg)}}.d,.li{transform-box:fill-box}.d{transform-origin:center}`;
   let out = [R, R * 0.66, R * 0.33].map((r) => `<circle cx="${cx}" cy="${cy}" r="${n(r)}" fill="none" stroke="${c.line}" stroke-width="2"/>`).join('');
   const [ax, ay] = pt(-46, R), [bx, by] = pt(0, R);
-  out += `<g class="sw"><path d="M${cx} ${cy}L${ax} ${ay}A${R} ${R} 0 0 1 ${bx} ${by}Z" fill="${ORANGE}" opacity=".16"/><path d="M${cx} ${cy}L${bx} ${by}" stroke="${ORANGE}" stroke-width="4"/></g>`;
+  out += `<g class="sw"><path d="M${cx} ${cy}L${ax} ${ay}A${R} ${R} 0 0 1 ${bx} ${by}Z" fill="${c.hot}" opacity=".16"/><path d="M${cx} ${cy}L${bx} ${by}" stroke="${c.hot}" stroke-width="4"/></g>`;
   hits.forEach(([a, r], i) => {
     const [x, y] = pt(a, r), t = (a / 360) * T, ly = 62 + i * 44;
     css += `.d${i}{animation:d${i} ${T}s infinite}.l${i}{animation:l${i} ${T}s infinite}` +
-      kf(`d${i}`, T, [[0, `fill:${c.ink};transform:scale(1)`], [t, `fill:${c.ink};transform:scale(1)`], [t + 0.12, `fill:${ORANGE};transform:scale(1.7)`], [t + 0.5, `fill:${ORANGE};transform:scale(1)`], [T - 0.3, `fill:${ORANGE};transform:scale(1)`], [T, `fill:${c.ink};transform:scale(1)`]]) +
+      kf(`d${i}`, T, [[0, `fill:${c.ink};transform:scale(1)`], [t, `fill:${c.ink};transform:scale(1)`], [t + 0.12, `fill:${c.hot};transform:scale(1.7)`], [t + 0.5, `fill:${c.hot};transform:scale(1)`], [T - 0.3, `fill:${c.hot};transform:scale(1)`], [T, `fill:${c.ink};transform:scale(1)`]]) +
       kf(`l${i}`, T, [[0, 'transform:scaleX(0);opacity:1'], [t + 0.15, 'transform:scaleX(0);animation-timing-function:cubic-bezier(.2,.8,.2,1)'], [t + 0.7, 'transform:scaleX(1);opacity:1'], [T - 0.35, 'transform:scaleX(1);opacity:1'], [T - 0.05, 'transform:scaleX(1);opacity:0'], [T, 'transform:scaleX(0);opacity:0']]);
-    out += `<rect class="d d${i}" x="${n(x - 8)}" y="${n(y - 8)}" width="16" height="16" fill="${ORANGE}"/>` +
-      `<rect x="350" y="${ly}" width="24" height="24" fill="${c.soft}"/><rect class="li l${i}" x="350" y="${ly}" width="24" height="24" fill="${ORANGE}"/>` +
+    out += `<rect class="d d${i}" x="${n(x - 8)}" y="${n(y - 8)}" width="16" height="16" fill="${c.hot}"/>` +
+      `<rect x="350" y="${ly}" width="24" height="24" fill="${c.soft}"/><rect class="li l${i}" x="350" y="${ly}" width="24" height="24" fill="${c.hot}"/>` +
       `<rect class="li l${i}" x="386" y="${ly + 5}" width="${lens[i]}" height="14" fill="${c.ink}"/>`;
   });
   return [css, out];
@@ -225,8 +228,8 @@ const scenes = {
   gowithbae: [bae, 'Animation: one contract writes matching code on both sides'],
   radar: [radar, 'Animation: a radar sweep turns four sources into a digest'],
 };
-for (const [file, [draw, title]] of Object.entries(scenes))
-  for (const [theme, c] of Object.entries(themes)) {
-    const [css, body] = draw(c);
-    writeFileSync(join(OUT, `${file}-${theme}.svg`), svg(W, H, title, css, `<rect width="${W}" height="${H}" fill="${c.bg}"/>${body}`));
-  }
+for (const [file, [draw, title]] of Object.entries(scenes)) {
+  const c = colors[file];
+  const [css, body] = draw(c);
+  writeFileSync(join(OUT, `${file}.svg`), svg(W, H, title, css, `<rect width="${W}" height="${H}" fill="${c.bg}"/>${body}`));
+}

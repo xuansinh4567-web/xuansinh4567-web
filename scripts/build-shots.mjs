@@ -10,7 +10,8 @@ const SRC = process.argv[2];
 const OUT = join(import.meta.dirname, '..', 'assets');
 
 const W = 1200, H = 576;
-const ORANGE = '#ff4f00', INK = '#121212';
+const INK = '#121212';
+const MOMO = ['#a50064', '#e0308f'], NEXUS = ['#2060f0', '#0c2a78', '#5486f5'], BAE = ['#e8636b', '#f7b0a8'];
 const P = 4.2, IN = 0.75; // seconds per screenshot, seconds to cover or uncover
 const n = (v) => +v.toFixed(3);
 const kf = (name, T, steps) => `@keyframes ${name}{${steps.map(([t, css]) => `${n((t / T) * 100)}%{${css}}`).join('')}}`;
@@ -24,7 +25,7 @@ async function shot(file, crop) {
 async function phones(files) {
   const pw = 330, gap = 48, x0 = (W - files.length * pw - (files.length - 1) * gap) / 2, h = 800;
   const layers = await Promise.all(files.map(async (f, i) => ({ input: await sharp(join(SRC, f)).resize({ width: pw }).toBuffer(), left: x0 + i * (pw + gap), top: 42 })));
-  const { data } = await sharp({ create: { width: W, height: h, channels: 3, background: ORANGE } }).composite(layers).webp({ quality: 80 }).toBuffer({ resolveWithObject: true });
+  const { data } = await sharp({ create: { width: W, height: h, channels: 3, background: MOMO[1] } }).composite(layers).webp({ quality: 80 }).toBuffer({ resolveWithObject: true });
   return { uri: `data:image/webp;base64,${data.toString('base64')}`, h };
 }
 
@@ -37,20 +38,20 @@ const piece = (i, attrs, hidden, delay) => {
 const covers = {
   // MIRA: a gate shuts from above and below
   gate: () => [
-    piece(0, `width="${W}" height="${H / 2 + 1}" fill="${ORANGE}"`, 'transform:translateY(-101%)', 0.1),
-    piece(1, `y="${H / 2}" width="${W}" height="${H / 2}" fill="${ORANGE}"`, 'transform:translateY(101%)', 0.1),
-    piece(2, `width="${W}" height="${H / 2 + 1}" fill="${INK}"`, 'transform:translateY(-101%)', 0),
-    piece(3, `y="${H / 2}" width="${W}" height="${H / 2}" fill="${INK}"`, 'transform:translateY(101%)', 0),
+    piece(0, `width="${W}" height="${H / 2 + 1}" fill="${MOMO[1]}"`, 'transform:translateY(-101%)', 0.1),
+    piece(1, `y="${H / 2}" width="${W}" height="${H / 2}" fill="${MOMO[1]}"`, 'transform:translateY(101%)', 0.1),
+    piece(2, `width="${W}" height="${H / 2 + 1}" fill="${MOMO[0]}"`, 'transform:translateY(-101%)', 0),
+    piece(3, `y="${H / 2}" width="${W}" height="${H / 2}" fill="${MOMO[0]}"`, 'transform:translateY(101%)', 0),
   ],
   // Nexus: booking slots fill up, then free up
   slots: () => Array.from({ length: 18 }, (_, i) => {
     const q = i % 6, r = Math.floor(i / 6);
-    return piece(i, `x="${q * 200}" y="${r * 192}" width="201" height="193" fill="${(q * 2 + r * 3) % 7 === 0 ? ORANGE : INK}" style="transform-origin:${r % 2 ? 'right' : 'left'}"`, 'transform:scaleX(0)', n((q + r) * 0.035));
+    return piece(i, `x="${q * 200}" y="${r * 192}" width="201" height="193" fill="${NEXUS[[0, 0, 1, 0, 2][(q * 2 + r * 3) % 5]]}" style="transform-origin:${r % 2 ? 'right' : 'left'}"`, 'transform:scaleX(0)', n((q + r) * 0.035));
   }),
   // GoWithBae: two halves meet in the middle
   doors: () => [
-    piece(0, `width="${W / 2 + 1}" height="${H}" fill="${ORANGE}"`, 'transform:translateX(-101%)', 0.05),
-    piece(1, `x="${W / 2}" width="${W / 2}" height="${H}" fill="${INK}"`, 'transform:translateX(101%)', 0.05),
+    piece(0, `width="${W / 2 + 1}" height="${H}" fill="${BAE[0]}"`, 'transform:translateX(-101%)', 0.05),
+    piece(1, `x="${W / 2}" width="${W / 2}" height="${H}" fill="${BAE[1]}"`, 'transform:translateX(101%)', 0.05),
   ],
   // Van Gogh: broad strokes painted across
   strokes: () => ['#1d3b7a', '#e0a526', '#12264f', '#2f5fa8', '#e0a526', '#1d3b7a'].map((f, i) =>
