@@ -1,16 +1,21 @@
 <p>
   <a href="https://xuansinh-portfolio.web.app">
-    <img src="assets/hero.svg" width="100%" alt="Xuân Sinh. Java Backend &amp; Full-Stack Developer. Core stack: React, TypeScript, Spring Boot, Java, PostgreSQL." />
+    <img src="assets/hero.svg" width="100%" alt="Xuân Sinh. Java Full-Stack Developer. Core stack: React, TypeScript, Spring Boot, Java, PostgreSQL." />
   </a>
 </p>
 
-I'm a Software Engineering student at FPT University in Ho Chi Minh City. I build web systems with Java, Spring Boot and TypeScript, from the database schema to the interface, and add AI where it helps. I'm looking for a **Software Engineer internship in Java Backend or Full-Stack**.
+I'm a Software Engineering student at FPT University in Ho Chi Minh City. I build web systems with Java, Spring Boot and TypeScript, from the database schema to the interface, and add AI where it helps. I'm looking for a **Software Engineer internship**, backend or full-stack.
 
 **[Portfolio](https://xuansinh-portfolio.web.app)** &nbsp;/&nbsp; **[Email](mailto:xuansinh4567@gmail.com)**
 
 ## Featured projects
 
 <table>
+  <tr>
+    <td colspan="2">
+      <a href="https://momo-mira-copilot.vercel.app"><img src="assets/shot-mira.svg" width="100%" alt="MoMo MIRA: landing page, transfer warnings and the risk console" /></a>
+    </td>
+  </tr>
   <tr>
     <td width="38%" valign="top">
       <a href="https://momo-mira-copilot.vercel.app">
@@ -34,6 +39,11 @@ I'm a Software Engineering student at FPT University in Ho Chi Minh City. I buil
     </td>
   </tr>
   <tr>
+    <td colspan="2">
+      <a href="https://nexussport.duckdns.org/"><img src="assets/shot-nexus.svg" width="100%" alt="Nexus: home page, course booking with the AI assistant and the check-in desk" /></a>
+    </td>
+  </tr>
+  <tr>
     <td width="38%" valign="top">
       <a href="https://nexussport.duckdns.org/">
         <picture>
@@ -47,12 +57,17 @@ I'm a Software Engineering student at FPT University in Ho Chi Minh City. I buil
     <td valign="top">
       <h3>Nexus Sports Center</h3>
       <p><b>Multi-role management platform</b><br>Role: Full-Stack Developer, core workflows owner, team of 4</p>
-      <p>Runs a sports center end to end for managers, receptionists, coaches and members, from scheduling and payments to an AI assistant that answers from the club’s own policies.</p>
+      <p>Runs a sports center end to end for managers, receptionists, coaches and members, from scheduling and payments to an AI assistant that answers from the club's own policies.</p>
       <ul>
         <li>Built the schedule lock that checks coach, room and member together</li>
         <li>Built QR check-in, voucher and checkout guards, and course cancellation with refunds</li>
         <li>CI requires at least 95% test coverage</li>
       </ul>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <a href="https://gowithbae.vercel.app"><img src="assets/shot-gowithbae.svg" width="100%" alt="GoWithBae: home page and trending places" /></a>
     </td>
   </tr>
   <tr>
@@ -106,6 +121,8 @@ I'm a Software Engineering student at FPT University in Ho Chi Minh City. I buil
 | **[OJT Placement Portal](https://github.com/michaeltran8386/xelanbandap)** | Frontend and end-to-end tests, team project | University internship platform for students, companies and school admins: CVs, interview slots checked for conflicts, and offers with a deadline. |
 | **[Team Portal & Admin CMS](https://github.com/xuansinh4567-web/AI_THUC_CHIEN_2026)** | Full-stack, team site | Team website with its own admin CMS and API. Both sides share one validated data contract, and end-to-end tests run in CI. |
 | **[Van Gogh: Starry Night](https://github.com/xuansinh4567-web/van-gogh-starry-night)** | Solo, creative coding | Scroll through Van Gogh's paintings and life in WebGL, with custom shader transitions and music. [Demo](https://van-gogh-starry-night.vercel.app) |
+
+<a href="https://van-gogh-starry-night.vercel.app"><img src="assets/shot-vangogh.svg" width="100%" alt="Van Gogh: Starry Night, opening scene and gallery" /></a>
 
 ## Education
 

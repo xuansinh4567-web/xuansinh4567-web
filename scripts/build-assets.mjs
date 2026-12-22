@@ -49,7 +49,7 @@ const svg = (w, h, title, css, body) =>
   const size = 100 * ((homeX - DOT / 2 - 14 - PAD) / width(black, 'Xuân Sinh', 100, TR));
   const base = 238;
   const name = letters(black, 'Xuân Sinh', size, PAD, base, TR);
-  const sub = letters(bold, 'Java Backend & Full-Stack Developer', 45, PAD + 4, 318, -0.015);
+  const sub = letters(bold, 'Java Full-Stack Developer', 52, PAD + 4, 318, -0.015);
 
   const T = 11;
   const drop = RAIL - base; // full stop -> top edge of the rail
@@ -101,7 +101,7 @@ const svg = (w, h, title, css, body) =>
     `<path class="s" d="${sub.paths.join('')}" fill="${INK}"/>` +
     `<path d="M0 ${RAIL}H${W}" stroke="${INK}" stroke-width="3"/>${cells}` +
     `<g class="in"><rect class="dot" x="${n(homeX - DOT / 2)}" y="${base - DOT}" width="${DOT}" height="${DOT}" fill="#f3f1ec"/></g>`;
-  writeFileSync(join(OUT, 'hero.svg'), svg(W, H, 'Xuân Sinh, Java Backend &amp; Full-Stack Developer. Core stack: React, TypeScript, Spring Boot, Java, PostgreSQL', css, body));
+  writeFileSync(join(OUT, 'hero.svg'), svg(W, H, 'Xuân Sinh, Java Full-Stack Developer. Core stack: React, TypeScript, Spring Boot, Java, PostgreSQL', css, body));
 }
 
 /* ------------------------------------------------------ project scenes -- */
