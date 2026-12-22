@@ -13,7 +13,7 @@ I'm a Software Engineering student at FPT University in Ho Chi Minh City. I buil
 <table>
   <tr>
     <td colspan="2">
-      <a href="https://momo-mira-copilot.vercel.app"><img src="assets/shot-mira.svg" width="100%" alt="MoMo MIRA: landing page, transfer warnings and the risk console" /></a>
+      <a href="https://momo-mira-copilot.vercel.app"><img src="assets/screens-mira.svg" width="100%" alt="MoMo MIRA: landing page, transfer warnings and the risk console" /></a>
     </td>
   </tr>
   <tr>
@@ -37,7 +37,7 @@ I'm a Software Engineering student at FPT University in Ho Chi Minh City. I buil
   </tr>
   <tr>
     <td colspan="2">
-      <a href="https://nexussport.duckdns.org/"><img src="assets/shot-nexus.svg" width="100%" alt="Nexus: home page, course booking with the AI assistant and the check-in desk" /></a>
+      <a href="https://nexussport.duckdns.org/"><img src="assets/screens-nexus.svg" width="100%" alt="Nexus: home page, course booking with the AI assistant and the check-in desk" /></a>
     </td>
   </tr>
   <tr>
@@ -61,7 +61,7 @@ I'm a Software Engineering student at FPT University in Ho Chi Minh City. I buil
   </tr>
   <tr>
     <td colspan="2">
-      <a href="https://gowithbae.vercel.app"><img src="assets/shot-gowithbae.svg" width="100%" alt="GoWithBae: home page and trending places" /></a>
+      <a href="https://gowithbae.vercel.app"><img src="assets/screens-gowithbae.svg" width="100%" alt="GoWithBae: home page and trending places" /></a>
     </td>
   </tr>
   <tr>
@@ -110,7 +110,7 @@ I'm a Software Engineering student at FPT University in Ho Chi Minh City. I buil
 | **[Team Portal & Admin CMS](https://github.com/xuansinh4567-web/AI_THUC_CHIEN_2026)** | Full-stack, team site | Team website with its own admin CMS and API. Both sides share one validated data contract, and end-to-end tests run in CI. |
 | **[Van Gogh: Starry Night](https://github.com/xuansinh4567-web/van-gogh-starry-night)** | Solo, creative coding | Scroll through Van Gogh's paintings and life in WebGL, with custom shader transitions and music. [Demo](https://van-gogh-starry-night.vercel.app) |
 
-<a href="https://van-gogh-starry-night.vercel.app"><img src="assets/shot-vangogh.svg" width="100%" alt="Van Gogh: Starry Night, opening scene and gallery" /></a>
+<a href="https://van-gogh-starry-night.vercel.app"><img src="assets/screens-vangogh.svg" width="100%" alt="Van Gogh: Starry Night, opening scene and gallery" /></a>
 
 ## Education
 

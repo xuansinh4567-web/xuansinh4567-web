@@ -1,4 +1,4 @@
-// Generates assets/shot-*.svg: real screenshots with a cover/reveal transition between them.
+// Generates assets/screens-*.svg: real screenshots with a cover/reveal transition between them.
 // Every loop starts covered, so the first thing a visitor sees is the reveal.
 //   npm i --no-save sharp && node scripts/build-shots.mjs <folder with the screenshots>
 import { createRequire } from 'node:module';
@@ -10,9 +10,8 @@ const SRC = process.argv[2];
 const OUT = join(import.meta.dirname, '..', 'assets');
 
 const W = 1200, H = 576;
-const INK = '#121212';
 const MOMO = ['#a50064', '#e0308f'], NEXUS = ['#2060f0', '#0c2a78', '#5486f5'], BAE = ['#e8636b', '#f7b0a8'];
-const P = 4.2, IN = 0.75; // seconds per screenshot, seconds to cover or uncover
+const P = 4.2, IN = 1; // seconds per screenshot, seconds from closing to the next reveal
 const n = (v) => +v.toFixed(3);
 const kf = (name, T, steps) => `@keyframes ${name}{${steps.map(([t, css]) => `${n((t / T) * 100)}%{${css}}`).join('')}}`;
 
@@ -58,9 +57,9 @@ const covers = {
     piece(i, `y="${i * 96}" width="${W}" height="97" fill="${f}"`, `transform:translateX(${i % 2 ? '' : '-'}101%)`, i * 0.045)),
 };
 
-async function build(name, title, cover, shots) {
+async function build(name, title, bg, cover, shots) {
   const T = P * shots.length;
-  let css = '', body = `<rect width="${W}" height="${H}" fill="${INK}"/>`;
+  let css = '', body = `<rect width="${W}" height="${H}" fill="${bg}"/>`;
   shots.forEach((s, i) => {
     const t = i * P, dy = Math.min(0, H - s.h);
     const still = dy > -12;
@@ -78,13 +77,13 @@ async function build(name, title, cover, shots) {
   css += parts.map(([c]) => c).join('');
   body += parts.map(([, r]) => r).join('');
   const file = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="${title}"><title>${title}</title><style>${css}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>${body}</svg>\n`;
-  writeFileSync(join(OUT, `shot-${name}.svg`), file);
+  writeFileSync(join(OUT, `screens-${name}.svg`), file);
   console.log(name, Math.round(file.length / 1024) + ' KB');
 }
 
 await Promise.all([
-  build('mira', 'MoMo MIRA screenshots', covers.gate, await Promise.all([shot('momo-landing.jpg'), phones(['momo-confirm-safe.jpg', 'momo-confirm-police.jpg', 'momo-cooling.jpg']), shot('momo-admin.jpg')])),
-  build('nexus', 'Nexus Sports Center screenshots', covers.slots, await Promise.all(['sports-hero.jpg', 'sports-ai-rag.jpg', 'sports-checkin.jpg'].map((f) => shot(f, { left: 0, top: 6, width: 1010, height: 485 })))),
-  build('gowithbae', 'GoWithBae screenshots', covers.doors, await Promise.all(['gowithbae-home.jpg', 'gowithbae-trending.jpg'].map((f) => shot(f)))),
-  build('vangogh', 'Van Gogh: Starry Night screenshots', covers.strokes, await Promise.all(['vangogh-hero.jpg', 'vangogh-gallery.jpg'].map((f) => shot(f)))),
+  build('mira', 'MoMo MIRA screenshots', MOMO[0], covers.gate, await Promise.all([shot('momo-landing.jpg'), phones(['momo-confirm-safe.jpg', 'momo-confirm-police.jpg', 'momo-cooling.jpg']), shot('momo-admin.jpg')])),
+  build('nexus', 'Nexus Sports Center screenshots', NEXUS[0], covers.slots, await Promise.all(['sports-hero.jpg', 'sports-ai-rag.jpg', 'sports-checkin.jpg'].map((f) => shot(f, { left: 0, top: 6, width: 1010, height: 485 })))),
+  build('gowithbae', 'GoWithBae screenshots', BAE[0], covers.doors, await Promise.all(['gowithbae-home.jpg', 'gowithbae-trending.jpg'].map((f) => shot(f)))),
+  build('vangogh', 'Van Gogh: Starry Night screenshots', '#12264f', covers.strokes, await Promise.all(['vangogh-hero.jpg', 'vangogh-gallery.jpg'].map((f) => shot(f)))),
 ]);
