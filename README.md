@@ -1,12 +1,23 @@
 <p>
   <a href="https://xuansinh-portfolio.web.app">
-    <img src="assets/hero.svg" width="100%" alt="Xuân Sinh. Java Full-Stack Developer. Core stack: React, TypeScript, Spring Boot, Java, PostgreSQL." />
+    <img src="assets/intro.svg" width="100%" alt="Hi there, I'm Xuân Sinh. Java Full-Stack Developer. Core stack: React, TypeScript, Spring Boot, Java, PostgreSQL." />
   </a>
 </p>
 
-I'm a Software Engineering student at FPT University in Ho Chi Minh City. I build web systems with Java, Spring Boot and TypeScript, from the database schema to the interface, and add AI where it helps. I'm looking for a **Software Engineer internship**, backend or full-stack.
+**Welcome to my profile!** I'm a software developer and Software Engineering student at FPT University in Ho Chi Minh City. Through hackathons, team products and personal automation tools, I turn complex real-world workflows into reliable web systems.
+
+I specialize in backend and full-stack development with Java, Spring Boot and TypeScript: contract-first APIs with OpenAPI, relational database design, role-based security, and React and Next.js interfaces. I also build practical AI features, such as RAG assistants and Gemini pipelines, and back my work with automated tests in JUnit, Vitest and Playwright.
+
+I'm looking for a **Software Engineer internship**, backend or full-stack.
 
 **[Portfolio](https://xuansinh-portfolio.web.app)** &nbsp;/&nbsp; **[Email](mailto:xuansinh4567@gmail.com)**
+
+## Tech stack
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" width="100%" alt="Backend: Java, Spring Boot, Spring Security, Hibernate, Node.js, Express, OpenAPI. Frontend: TypeScript, JavaScript, React, Next.js, Redux, Tailwind CSS, Three.js. Data and AI: PostgreSQL, MySQL, SQL Server, Supabase, Flyway, Gemini. Test and DevOps: JUnit 5, Vitest, Playwright, SonarQube, Docker, GitHub Actions, Git." />
+</picture>
 
 ## Featured projects
 
@@ -21,7 +32,7 @@ I'm a Software Engineering student at FPT University in Ho Chi Minh City. I buil
       <a href="https://momo-mira-copilot.vercel.app">
         <img src="assets/mira.svg" width="100%" alt="Transfers pass a checkpoint and the suspicious one is stopped" />
       </a>
-      <p><code>Next.js</code> <code>TypeScript</code> <code>Supabase</code> <code>Gemini</code></p>
+      <p><code>Next.js</code> <code>TypeScript</code> <code>Supabase</code> <code>Gemini</code> <code>Docker</code> <code>Vitest</code></p>
       <p><a href="https://momo-mira-copilot.vercel.app"><b>Demo</b></a> &nbsp;/&nbsp; <a href="https://github.com/xuansinh4567-web/-momo-mira-copilot"><b>Code</b></a></p>
     </td>
     <td valign="top">
@@ -45,7 +56,7 @@ I'm a Software Engineering student at FPT University in Ho Chi Minh City. I buil
       <a href="https://nexussport.duckdns.org/">
         <img src="assets/nexus.svg" width="100%" alt="A booking skips busy slots and locks the first free one" />
       </a>
-      <p><code>Java</code> <code>Spring Boot</code> <code>React</code> <code>MySQL</code></p>
+      <p><code>Java</code> <code>Spring Boot</code> <code>React</code> <code>MySQL</code> <code>Flyway</code> <code>Docker</code></p>
       <p><a href="https://nexussport.duckdns.org/"><b>Demo</b></a> &nbsp;/&nbsp; <a href="https://github.com/DinDin2312/SWP391-team-4"><b>Code</b></a></p>
     </td>
     <td valign="top">
@@ -69,7 +80,7 @@ I'm a Software Engineering student at FPT University in Ho Chi Minh City. I buil
       <a href="https://gowithbae.vercel.app">
         <img src="assets/gowithbae.svg" width="100%" alt="One API contract writes matching code on both sides" />
       </a>
-      <p><code>Java 21</code> <code>Spring Boot</code> <code>React</code> <code>PostgreSQL</code></p>
+      <p><code>Java 21</code> <code>Spring Boot</code> <code>OpenAPI</code> <code>React</code> <code>TypeScript</code> <code>PostgreSQL</code></p>
       <p><a href="https://gowithbae.vercel.app"><b>Demo</b></a> &nbsp;/&nbsp; <a href="https://github.com/michaeltran8386/gowithbae-be"><b>Backend</b></a> &nbsp;/&nbsp; <a href="https://github.com/michaeltran8386/gowithbae-fe"><b>Frontend</b></a></p>
     </td>
     <td valign="top">
@@ -87,7 +98,7 @@ I'm a Software Engineering student at FPT University in Ho Chi Minh City. I buil
       <a href="https://github.com/xuansinh4567-web/dev-tech-radar">
         <img src="assets/radar.svg" width="100%" alt="A radar sweep turns four news sources into one digest" />
       </a>
-      <p><code>TypeScript</code> <code>Node.js</code> <code>Gemini</code> <code>GitHub Actions</code></p>
+      <p><code>TypeScript</code> <code>Node.js</code> <code>Gemini</code> <code>GitHub Actions</code> <code>Telegram Bot</code> <code>Vitest</code></p>
       <p><a href="https://github.com/xuansinh4567-web/dev-tech-radar"><b>Code</b></a></p>
     </td>
     <td valign="top">

@@ -1,5 +1,5 @@
 // Generates the animated SVGs in assets/ (text is outlined, so no web fonts are needed).
-//   npm i --no-save opentype.js@1.3.4 @fontsource/archivo && node scripts/build-assets.mjs
+//   npm i --no-save opentype.js@1.3.4 @fontsource/archivo simple-icons@11 && node scripts/build-assets.mjs
 import { createRequire } from 'node:module';
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -41,15 +41,16 @@ const svg = (w, h, title, css, body) =>
 
 /* ---------------------------------------------------------------- hero -- */
 {
-  const W = 1200, H = 524, PAD = 48, RAIL = 408, DOT = 46;
+  const W = 1200, H = 588, PAD = 48, RAIL = 472, DOT = 46;
   const stack = ['React', 'TypeScript', 'Spring Boot', 'Java', 'PostgreSQL'];
   const cw = W / stack.length;
   const homeX = cw * 4.5; // the full stop rests exactly above the last cell
   const TR = -0.045;
   const size = 100 * ((homeX - DOT / 2 - 14 - PAD) / width(black, 'Xuân Sinh', 100, TR));
-  const base = 238;
+  const base = 302;
+  const hi = letters(bold, "Hi there, I'm", 52, PAD + 4, 92, -0.015);
   const name = letters(black, 'Xuân Sinh', size, PAD, base, TR);
-  const sub = letters(bold, 'Java Full-Stack Developer', 52, PAD + 4, 318, -0.015);
+  const sub = letters(bold, 'Java Full-Stack Developer', 52, PAD + 4, 382, -0.015);
 
   const T = 11;
   const drop = RAIL - base; // full stop -> top edge of the rail
@@ -76,6 +77,7 @@ const svg = (w, h, title, css, body) =>
   let css =
     `.l{animation:rise .8s cubic-bezier(.2,.8,.2,1) backwards}@keyframes rise{from{transform:translateY(${n(size)}px)}}` +
     `.s{animation:wipe .7s .55s cubic-bezier(.7,0,.2,1) backwards}@keyframes wipe{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}` +
+    `.h{animation:wipe .6s .1s cubic-bezier(.7,0,.2,1) backwards}` +
     `.in{animation:land .5s .9s cubic-bezier(.5,0,.8,.5) backwards}@keyframes land{from{transform:translateY(-300px)}}` +
     `.dot{transform-box:fill-box;transform-origin:center;animation:run ${T}s infinite}` +
     `.b{transform:scaleY(0);transform-box:fill-box;transform-origin:top}` +
@@ -95,13 +97,14 @@ const svg = (w, h, title, css, body) =>
       `<path class="t${i}" d="${p}" fill="${INK}"/>`;
   });
   const body =
-    `<clipPath id="c"><rect width="${W}" height="${base + 4}"/></clipPath>` +
+    `<clipPath id="c"><rect y="104" width="${W}" height="${base - 100}"/></clipPath>` +
     `<rect width="${W}" height="${H}" fill="${ORANGE}"/>` +
     `<g clip-path="url(#c)" fill="${INK}">${name.paths.map((d, i) => `<path class="l" style="animation-delay:${n(i * 0.05)}s" d="${d}"/>`).join('')}</g>` +
+    `<path class="h" d="${hi.paths.join('')}" fill="${INK}"/>` +
     `<path class="s" d="${sub.paths.join('')}" fill="${INK}"/>` +
     `<path d="M0 ${RAIL}H${W}" stroke="${INK}" stroke-width="3"/>${cells}` +
     `<g class="in"><rect class="dot" x="${n(homeX - DOT / 2)}" y="${base - DOT}" width="${DOT}" height="${DOT}" fill="#f3f1ec"/></g>`;
-  writeFileSync(join(OUT, 'hero.svg'), svg(W, H, 'Xuân Sinh, Java Full-Stack Developer. Core stack: React, TypeScript, Spring Boot, Java, PostgreSQL', css, body));
+  writeFileSync(join(OUT, 'intro.svg'), svg(W, H, 'Hi there, I&apos;m Xuân Sinh, Java Full-Stack Developer. Core stack: React, TypeScript, Spring Boot, Java, PostgreSQL', css, body));
 }
 
 /* ------------------------------------------------------ project scenes -- */
@@ -232,4 +235,52 @@ for (const [file, [draw, title]] of Object.entries(scenes)) {
   const c = colors[file];
   const [css, body] = draw(c);
   writeFileSync(join(OUT, `${file}.svg`), svg(W, H, title, css, `<rect width="${W}" height="${H}" fill="${c.bg}"/>${body}`));
+}
+
+/* --------------------------------------------------------- tech stack -- */
+{
+  const icons = require('simple-icons');
+  const groups = [
+    ['Backend', 1, 'Java:Openjdk:c96f00', 'Spring Boot:Springboot', 'Spring Security:Springsecurity', 'Hibernate:Hibernate', 'Node.js:Nodedotjs', 'Express:Express', 'OpenAPI:Openapiinitiative'],
+    ['Frontend', 1, 'TypeScript:Typescript', 'JavaScript:Javascript', 'React:React', 'Next.js:Nextdotjs', 'Redux:Redux', 'Tailwind CSS:Tailwindcss', 'Three.js:Threedotjs'],
+    ['Data & AI', 2, 'PostgreSQL:Postgresql', 'MySQL:Mysql', 'SQL Server:Microsoftsqlserver', 'Supabase:Supabase', 'Flyway:Flyway', 'Gemini:Googlegemini'],
+    ['Test & DevOps', 1, 'JUnit 5:Junit5', 'Vitest:Vitest', 'Playwright:Playwright', 'SonarQube:Sonarqube', 'Docker:Docker', 'GitHub Actions:Githubactions', 'Git:Git'],
+  ];
+  const W = 1200, CW = 300, CH = 88, T = 10, I = 38;
+  const lum = (h) => { const [r, g, b] = [0, 2, 4].map((i) => (parseInt(h.slice(i, i + 2), 16) / 255) ** 2.2); return 0.2126 * r + 0.7152 * g + 0.0722 * b; };
+  const contrast = (a, b) => (Math.max(lum(a), lum(b)) + 0.05) / (Math.min(lum(a), lum(b)) + 0.05);
+  const pages = { light: { bg: 'f3f1ec', ink: '121212', line: 'cfcbc2' }, dark: { bg: '17181a', ink: 'ede9e1', line: '3b3c3e' } };
+  for (const [theme, c] of Object.entries(pages)) {
+    // every cell starts in its brand colour, then opens to the plain cell
+    const css =
+      `.f{transform-box:fill-box;transform-origin:right;transform:scaleX(0);animation:f ${T}s var(--d) infinite both}.i,.t{animation:i ${T}s var(--d) infinite both}.i{fill:var(--c)}.t{fill:#${c.ink};animation-name:t}` +
+      kf('f', T, [[0, 'transform:scaleX(1)'], [0.35, 'transform:scaleX(1);animation-timing-function:cubic-bezier(.75,0,.2,1)'], [0.9, 'transform:scaleX(0)'], [8.4, 'transform:scaleX(0);animation-timing-function:cubic-bezier(.75,0,.2,1)'], [8.95, 'transform:scaleX(1)'], [T, 'transform:scaleX(1)']]) +
+      kf('i', T, [[0, 'fill:var(--w)'], [0.5, 'fill:var(--w)'], [0.75, 'fill:var(--c)'], [8.55, 'fill:var(--c)'], [8.8, 'fill:var(--w)'], [T, 'fill:var(--w)']]) +
+      kf('t', T, [[0, 'fill:var(--w)'], [0.5, 'fill:var(--w)'], [0.75, `fill:#${c.ink}`], [8.55, `fill:#${c.ink}`], [8.8, 'fill:var(--w)'], [T, 'fill:var(--w)']]);
+    let body = '', labels = '', cell = 0;
+    for (const [label, span, ...items] of groups) {
+      const lx = (cell % 4) * CW, ly = Math.floor(cell / 4) * CH;
+      labels += `<rect x="${lx}" y="${ly}" width="${CW * span}" height="${CH}" fill="${ORANGE}"/><path d="${letters(black, label, 36, lx + 24, ly + 57, -0.025).paths.join('')}" fill="${INK}"/>`;
+      cell += span;
+      for (const item of items) {
+        const [name, key, hex] = item.split(':');
+        const icon = icons['si' + key];
+        if (!icon) throw new Error('no icon for ' + name);
+        const brand = (hex ?? icon.hex).toLowerCase();
+        const x = (cell % 4) * CW, row = Math.floor(cell / 4), y = row * CH;
+        const logo = contrast(brand, c.bg) < 1.9 ? c.ink : brand; // near-invisible logos fall back to the text colour
+        const on = contrast(brand, 'ffffff') < 2 ? '121212' : 'ffffff';
+        const size = Math.min(29, (29 * (CW - 24 - I - 14 - 14)) / width(bold, name, 29, -0.015));
+        body +=
+          `<g style="--c:#${logo};--w:#${on};--d:${n((cell % 4) * 0.09 + row * 0.07)}s"><rect class="f" x="${x}" y="${y}" width="${CW}" height="${CH}" fill="#${brand}"/>` +
+          `<path class="i" transform="translate(${x + 24} ${y + (CH - I) / 2}) scale(${n(I / 24)})" d="${icon.path}"/>` +
+          `<path class="t" d="${letters(bold, name, size, x + 24 + I + 14, y + CH / 2 + size * 0.35, -0.015).paths.join('')}"/></g>`;
+        cell++;
+      }
+    }
+    const H = (cell / 4) * CH;
+    const grid = [1, 2, 3].map((q) => `M${q * CW} 0V${H}`).join('') + Array.from({ length: cell / 4 - 1 }, (_, q) => `M0 ${(q + 1) * CH}H${W}`).join('');
+    const title = 'Tech stack. ' + groups.map(([l, , ...it]) => `${l}: ${it.map((i) => i.split(':')[0]).join(', ')}`).join('. ').replaceAll('&', '&amp;');
+    writeFileSync(join(OUT, `stack-${theme}.svg`), svg(W, H, title, css, `<rect width="${W}" height="${H}" fill="#${c.bg}"/>${body}<path d="${grid}" stroke="#${c.line}" stroke-width="2" fill="none"/>${labels}`));
+  }
 }
